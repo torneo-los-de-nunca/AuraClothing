@@ -1,0 +1,15 @@
+{
+  "name": "Aura Clothing",
+  "short_name": "Aura",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f4f1",
+  "theme_color": "#c26b74",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

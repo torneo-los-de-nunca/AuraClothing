@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Producto | Aura Clothing</title>
+  <meta name="description" content="Detalle de producto Aura Clothing.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Manrope:wght@300;400;500;600;700&family=Allura&display=swap" rel="stylesheet"><link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">\n      <button class="menu-btn" type="button" aria-label="Abrir menu" id="menuToggle" aria-controls="mobilePanel" aria-expanded="false">\n        <span></span>\n        <span></span>\n        <span></span>\n      </button>\n\n\n<a class="logo" href="/" aria-label="Aura Clothing inicio">
+  <img class="logo-mark" src="/logo-round.png" alt="Aura Clothing">
+  <span class="logo-text">
+    <span class="logo-title">Aura</span>
+    <span class="logo-script">Clothing</span>
+  </span>
+</a>
+
+      <nav class="nav" aria-label="Main">
+        <a href="/">Inicio</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button">Productos</button>
+          <div class="nav-menu" id="categoryMenu"></div>
+        </div>
+        <a href="/info.html">Informacion general</a>
+        <a href="/location.html">Ubicacion</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button">Cuenta</button>
+          <div class="nav-menu">
+            <a href="/account.html#login">Ingresar</a>
+            <a href="/account.html#register">Crear cuenta</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-pill" href="/cart.html" aria-label="Carrito">
+  <img class="cart-icon" src="/cart-icon.png" alt="">
+  <span class="cart-text">Mi carrito</span>
+  <span class="cart-count" id="cartCount">0</span>
+</a></div>
+    </div>
+
+    <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+      <a href="/">Inicio</a>
+      <details>
+        <summary>Productos</summary>
+        <div class="mobile-submenu" id="mobileCategoryMenu"></div>
+      </details>
+      <a href="/info.html">Informacion general</a>
+      <a href="/location.html">Ubicacion</a>
+      <details>
+        <summary>Cuenta</summary>
+        <div class="mobile-submenu">
+          <a href="/account.html#login">Ingresar</a>
+          <a href="/account.html#register">Crear cuenta</a>
+        </div>
+      </details>
+      <a href="/cart.html">Carrito</a>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="breadcrumb">
+      <a href="/">Inicio</a> / <a href="/products.html">Productos</a> / <span id="breadcrumbName">Detalle</span>
+    </div>
+    <section class="product-detail-page" id="productDetail"></section>
+  </main>
+
+  <section class="instagram-banner">
+    <div class="instagram-inner">
+      <p class="eyebrow">Estamos en Instagram</p>
+      <h3>@messi</h3>
+      <a class="btn ghost" href="https://instagram.com/messi" target="_blank" rel="noreferrer">Seguir</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <div class="logo footer-logo">
+  <img class="logo-mark" src="/logo-round.png" alt="Aura Clothing">
+</span>
+  <span class="logo-text">
+    <span class="logo-title">Aura</span>
+    <span class="logo-script">Clothing</span>
+  </span>
+</div>
+        <p>Moda femenina moderna, elegante y minimal.</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <a href="/">Inicio</a>
+        <a href="/products.html">Productos</a>
+        <a href="/info.html">Informacion general</a>
+        <a href="/location.html">Ubicacion</a>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>WhatsApp: +54 9 33492 663263</p>
+        <p>Email: hola@auraclothing.com</p>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <a href="https://instagram.com/messi" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+      </div>
+    </div>
+    <div class="footer-payments">
+      <div>
+        <h4>Medios de pago</h4>
+        <div class="badge-row">
+          <span>Visa</span>
+          <span>Mastercard</span>
+          <span>Amex</span>
+          <span>Mercado Pago</span>
+          <span>Transferencia</span>
+        </div>
+      </div>
+      <div>
+        <h4>Medios de envio</h4>
+        <div class="badge-row">
+          <span>Correo Argentino</span>
+          <span>Andreani</span>
+          <span>Retiro en local</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>2024 Aura Clothing. Todos los derechos reservados.</p>
+      <p>Politica de privacidad · Terminos y condiciones</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/54933492663263" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+    <span class="whatsapp-icon" aria-hidden="true"></span>
+  </a>
+
+  <dialog class="size-dialog" id="sizeDialog">
+    <div class="dialog-header">
+      <h3>Guia de talles</h3>
+      <button class="close" type="button" data-close-size>x</button>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Talle</th>
+          <th>Busto</th>
+          <th>Cintura</th>
+          <th>Cadera</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>XS</td>
+          <td>80-84</td>
+          <td>62-66</td>
+          <td>86-90</td>
+        </tr>
+        <tr>
+          <td>S</td>
+          <td>85-89</td>
+          <td>67-71</td>
+          <td>91-95</td>
+        </tr>
+        <tr>
+          <td>M</td>
+          <td>90-94</td>
+          <td>72-76</td>
+          <td>96-100</td>
+        </tr>
+        <tr>
+          <td>L</td>
+          <td>95-99</td>
+          <td>77-81</td>
+          <td>101-105</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="dialog-note">Medidas en centimetros. Si estas entre talles, elegi el mas comodo.</p>
+  </dialog>
+
+  <script type="module" src="/src/pages/product.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Aura Clothing logo">
+  <defs>
+    <style>
+      .serif { font-family: "Playfair Display", serif; }
+      .script { font-family: "Allura", cursive; }
+    </style>
+  </defs>
+  <circle cx="300" cy="300" r="280" fill="#ffffff"/>
+  <circle cx="300" cy="300" r="280" fill="none" stroke="#2b2426" stroke-width="8" opacity="0.1"/>
+  <text x="300" y="250" text-anchor="middle" class="serif" font-size="180" fill="#2b2426">A</text>
+  <text x="300" y="340" text-anchor="middle" class="serif" font-size="160" fill="#2b2426">C</text>
+  <circle cx="360" cy="330" r="6" fill="#2b2426"/>
+  <text x="300" y="430" text-anchor="middle" class="script" font-size="90" fill="#2b2426">Clothing</text>
+</svg>

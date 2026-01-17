@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuenta | Aura Clothing</title>
+  <meta name="description" content="Ingresar o crear cuenta en Aura Clothing.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Manrope:wght@300;400;500;600;700&family=Allura&display=swap" rel="stylesheet"><link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">\n      <button class="menu-btn" type="button" aria-label="Abrir menu" id="menuToggle" aria-controls="mobilePanel" aria-expanded="false">\n        <span></span>\n        <span></span>\n        <span></span>\n      </button>\n\n\n<a class="logo" href="/" aria-label="Aura Clothing inicio">
+  <img class="logo-mark" src="/logo-round.png" alt="Aura Clothing">
+  <span class="logo-text">
+    <span class="logo-title">Aura</span>
+    <span class="logo-script">Clothing</span>
+  </span>
+</a>
+
+      <nav class="nav" aria-label="Main">
+        <a href="/">Inicio</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button">Productos</button>
+          <div class="nav-menu" id="categoryMenu"></div>
+        </div>
+        <a href="/info.html">Informacion general</a>
+        <a href="/location.html">Ubicacion</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger active" type="button">Cuenta</button>
+          <div class="nav-menu">
+            <a href="/account.html#login">Ingresar</a>
+            <a href="/account.html#register">Crear cuenta</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-pill" href="/cart.html" aria-label="Carrito">
+  <img class="cart-icon" src="/cart-icon.png" alt="">
+  <span class="cart-text">Mi carrito</span>
+  <span class="cart-count" id="cartCount">0</span>
+</a></div>
+    </div>
+
+    <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+      <a href="/">Inicio</a>
+      <details>
+        <summary>Productos</summary>
+        <div class="mobile-submenu" id="mobileCategoryMenu"></div>
+      </details>
+      <a href="/info.html">Informacion general</a>
+      <a href="/location.html">Ubicacion</a>
+      <details open>
+        <summary>Cuenta</summary>
+        <div class="mobile-submenu">
+          <a href="/account.html#login">Ingresar</a>
+          <a href="/account.html#register">Crear cuenta</a>
+        </div>
+      </details>
+      <a href="/cart.html">Carrito</a>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <section class="page-hero">
+      <div>
+        <p class="eyebrow">Cuenta</p>
+        <h1>Ingresar o crear cuenta</h1>
+        <p>Podes comprar sin registrarte, pero crear cuenta acelera futuras compras.</p>
+      </div>
+    </section>
+
+    <section class="account-grid">
+      <div class="card admin-status" id="adminStatusCard">
+        <h3>Estado</h3>
+        <p id="accountStatus">Sesion: invitada</p>
+        <p class="form-note" id="adminMode">Modo administrador: inactivo</p>
+        <button class="btn ghost" type="button" id="logoutButton" hidden>Salir</button>
+      </div>
+      <form class="card" id="loginForm">
+        <h3>Ingresar</h3>
+        <label class="sr-only" for="loginEmail">Email</label>
+        <input id="loginEmail" name="email" type="email" placeholder="Email">
+        <label class="sr-only" for="loginPassword">Contrasena</label>
+        <input id="loginPassword" name="password" type="password" placeholder="Contrasena">
+        <button class="btn primary" type="submit">Ingresar</button>
+        <p class="form-note" id="loginStatus"></p>
+      </form>
+      <form class="card" id="registerForm">
+        <h3>Crear cuenta</h3>
+        <label class="sr-only" for="registerName">Nombre completo</label>
+        <input id="registerName" name="name" type="text" placeholder="Nombre completo">
+        <label class="sr-only" for="registerEmail">Email</label>
+        <input id="registerEmail" name="email" type="email" placeholder="Email">
+        <label class="sr-only" for="registerPassword">Contrasena</label>
+        <input id="registerPassword" name="password" type="password" placeholder="Contrasena">
+        <button class="btn ghost" type="submit">Crear cuenta</button>
+        <p class="form-note" id="registerStatus"></p>
+      </form>
+      <div class="card" id="checkout">
+        <h3>Checkout rapido</h3>
+        <p>Completa tus datos y elegi el medio de pago al finalizar en el carrito.</p>
+        <ul class="simple-list">
+          <li>Tarjeta de credito o debito</li>
+          <li>Transferencia bancaria</li>
+          <li>Mercado Pago</li>
+        </ul>
+        <a class="btn primary" href="/cart.html">Ir al carrito</a>
+      </div>
+    </section>
+
+    <section class="admin-panel" id="adminPanel" hidden>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Admin</p>
+          <h2>Gestion de catalogo</h2>
+        </div>
+      </div>
+      <div class="admin-grid">
+        <div class="card">
+          <h3>Categorias</h3>
+          <form id="categoryForm" class="inline-form">
+            <input id="categoryName" type="text" placeholder="Nueva categoria">
+            <button class="btn ghost" type="submit">Agregar</button>
+          </form>
+          <div class="list" id="categoryList"></div>
+        </div>
+        <div class="card">
+          <h3>Nuevo producto</h3>
+          <form id="productForm" class="stack-form">
+            <input id="productName" type="text" placeholder="Nombre del producto" required>
+            <input id="productPrice" type="number" placeholder="Precio" required>
+            <select id="productCategory" required></select>
+            <input id="productSizes" type="text" placeholder="Talles (ej: XS,S,M,L)">
+            <input id="productColors" type="text" placeholder="Colores (ej: Negro,Crema)">
+            <input id="productStock" type="number" placeholder="Stock disponible">
+            <label class="checkbox">
+              <input id="productFeatured" type="checkbox">
+              Destacado
+            </label>
+            <textarea id="productDescription" rows="3" placeholder="Descripcion"></textarea>
+            <input id="productImages" type="file" accept="image/*" multiple>
+            <button class="btn primary" type="submit">Guardar producto</button>
+            <p class="form-note" id="productStatus"></p>
+          </form>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Productos existentes</h3>
+        <div class="list" id="productList"></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="instagram-banner">
+    <div class="instagram-inner">
+      <p class="eyebrow">Estamos en Instagram</p>
+      <h3>@messi</h3>
+      <a class="btn ghost" href="https://instagram.com/messi" target="_blank" rel="noreferrer">Seguir</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <div class="logo footer-logo">
+  <img class="logo-mark" src="/logo-round.png" alt="Aura Clothing">
+</span>
+  <span class="logo-text">
+    <span class="logo-title">Aura</span>
+    <span class="logo-script">Clothing</span>
+  </span>
+</div>
+        <p>Moda femenina moderna, elegante y minimal.</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <a href="/">Inicio</a>
+        <a href="/products.html">Productos</a>
+        <a href="/info.html">Informacion general</a>
+        <a href="/location.html">Ubicacion</a>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>WhatsApp: +54 9 33492 663263</p>
+        <p>Email: hola@auraclothing.com</p>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <a href="https://instagram.com/messi" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+      </div>
+    </div>
+    <div class="footer-payments">
+      <div>
+        <h4>Medios de pago</h4>
+        <div class="badge-row">
+          <span>Visa</span>
+          <span>Mastercard</span>
+          <span>Amex</span>
+          <span>Mercado Pago</span>
+          <span>Transferencia</span>
+        </div>
+      </div>
+      <div>
+        <h4>Medios de envio</h4>
+        <div class="badge-row">
+          <span>Correo Argentino</span>
+          <span>Andreani</span>
+          <span>Retiro en local</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>2024 Aura Clothing. Todos los derechos reservados.</p>
+      <p>Politica de privacidad · Terminos y condiciones</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/54933492663263" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+    <span class="whatsapp-icon" aria-hidden="true"></span>
+  </a>
+
+  <script type="module" src="/src/pages/account.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

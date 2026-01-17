@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-label="Imagen pendiente">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f4f1"/>
+      <stop offset="100%" stop-color="#efe6df"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect x="90" y="140" width="420" height="520" rx="28" fill="#2b2426" opacity="0.08"/>
+  <text x="50%" y="50%" text-anchor="middle" font-family="Manrope, sans-serif" font-size="22" fill="#6f6467">Imagen pendiente</text>
+</svg>
